@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+psycopg2-binary
+nltk
+transformers
+torch
+requests
+python-dotenv
